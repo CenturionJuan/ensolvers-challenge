@@ -1,0 +1,49 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 { font-size: 2.5em; margin-bottom: 20px; }
+
+.card {
+  background: #2a2a2a;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.form-card input, .form-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #3a3a3a;
+  border: 1px solid #555;
+  color: white;
+  border-radius: 5px;
+}
+
+.form-card button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.filters { margin: 20px 0; }
+.actions { margin-top: 15px; display: flex; gap: 10px; }
+
+button { cursor: pointer; padding: 8px 12px; border-radius: 5px; border: 1px solid transparent; }
+button:hover { opacity: 0.9; }
+
+.delete-btn { background-color: #e63946; color: white; }
