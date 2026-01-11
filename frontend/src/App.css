@@ -1,49 +1,30 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
+#root { max-width: 1280px; margin: 0 auto; padding: 2rem; text-align: center; font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; }
+.container { max-width: 800px; margin: 0 auto; }
+h1 { margin-bottom: 30px; }
 
-.container {
-  max-width: 800px;
-  margin: 0 auto;
-}
+.card { background: #2a2a2a; padding: 20px; border-radius: 12px; margin-bottom: 20px; text-align: left; border: 1px solid #333; }
+.form-card { background: #202020; border: 1px solid #444; }
 
-h1 { font-size: 2.5em; margin-bottom: 20px; }
+input, textarea { width: 100%; padding: 12px; margin-bottom: 10px; background: #333; border: 1px solid #555; color: white; border-radius: 6px; box-sizing: border-box; }
+textarea { min-height: 80px; resize: vertical; }
+input:focus, textarea:focus { border-color: #646cff; outline: none; }
 
-.card {
-  background: #2a2a2a;
-  padding: 20px;
-  border-radius: 10px;
-  margin-bottom: 20px;
-  text-align: left;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-}
-
-.form-card input, .form-card textarea {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 10px;
-  background: #3a3a3a;
-  border: 1px solid #555;
-  color: white;
-  border-radius: 5px;
-}
-
-.form-card button {
-  background-color: #646cff;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  cursor: pointer;
-  border-radius: 5px;
-}
-
-.filters { margin: 20px 0; }
-.actions { margin-top: 15px; display: flex; gap: 10px; }
-
-button { cursor: pointer; padding: 8px 12px; border-radius: 5px; border: 1px solid transparent; }
-button:hover { opacity: 0.9; }
-
+button { cursor: pointer; padding: 8px 16px; border-radius: 6px; border: none; font-weight: bold; transition: 0.2s; }
+.save-btn { background-color: #646cff; color: white; width: 100%; margin-top: 10px; }
+.save-btn:hover { background-color: #535bf2; }
 .delete-btn { background-color: #e63946; color: white; }
+.small-btn { padding: 8px 12px; background: #444; color: white; }
+
+.tag-input-area { display: flex; gap: 10px; margin-bottom: 10px; }
+.tags-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.tag-pill { background: #646cff; color: white; padding: 4px 10px; border-radius: 20px; font-size: 0.8em; cursor: pointer; user-select: none; }
+.tag-pill:hover { background: #e63946; }
+
+.filters-bar { display: flex; gap: 15px; margin-bottom: 20px; justify-content: space-between; }
+.filters-bar input { margin-bottom: 0; width: 60%; }
+
+.note-header { display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px; }
+.note-header h3 { margin: 0; font-size: 1.2em; }
+.note-tags { display: flex; flex-wrap: wrap; gap: 5px; justify-content: flex-end; }
+.tag-badge { background: #444; color: #aaa; padding: 2px 8px; border-radius: 4px; font-size: 0.7em; }
+.actions { margin-top: 15px; display: flex; gap: 10px; }

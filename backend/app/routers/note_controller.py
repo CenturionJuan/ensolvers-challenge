@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from typing import List
+from typing import List, Optional
 
 from app.database import get_db
 from app.schemas.note import NoteCreate, NoteResponse, NoteUpdate
@@ -14,9 +14,13 @@ def create_note(note: NoteCreate, db: Session = Depends(get_db)):
     return service.create_note(note)
 
 @router.get("/", response_model=List[NoteResponse])
-def list_notes(archived: bool = False, db: Session = Depends(get_db)):
+def list_notes(
+    archived: bool = False, 
+    category: Optional[str] = None, 
+    db: Session = Depends(get_db)
+):
     service = NoteService(db)
-    return service.get_notes(archived=archived)
+    return service.get_notes(archived=archived, category=category)
 
 @router.patch("/{note_id}", response_model=NoteResponse)
 def update_note(note_id: int, note: NoteUpdate, db: Session = Depends(get_db)):

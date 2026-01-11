@@ -9,9 +9,11 @@ class NoteService:
     def create_note(self, note: NoteCreate):
         return self.repository.create(note)
 
-    def get_notes(self, archived: bool = False):
+    def get_notes(self, archived: bool = False, category: str = None):
         if archived:
             return self.repository.get_archived()
+        if category:
+            return self.repository.get_by_category(category)
         return self.repository.get_active()
 
     def update_note(self, note_id: int, note_data: NoteUpdate):
